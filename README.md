@@ -1,3 +1,7 @@
+[![make.fun · predicted-stocks-race-01](https://make.fun/badge/predicted-stocks-race-01.svg)](https://make.fun/bounty/predicted-stocks-race-01)
+[![rank](https://make.fun/badge/predicted-stocks-race-01/Guo-junjie/predicted-stocks/rank.svg)](https://make.fun/bounty/predicted-stocks-race-01)
+[![reward](https://make.fun/badge/predicted-stocks-race-01/Guo-junjie/predicted-stocks/reward.svg)](https://make.fun/bounty/predicted-stocks-race-01)
+
 # Lulu Steady Equities
 
 A low-volatility paper-trading bot for the make.fun
